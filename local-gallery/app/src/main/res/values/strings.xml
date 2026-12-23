@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Local Gallery</string>
+    <string name="no_images">No images selected</string>
+    <string name="select_photos">Select photos</string>
+    <string name="share">Share</string>
+    <string name="error_loading">Unable to load image</string>
+    <string name="content_description_placeholder">Placeholder</string>
+    <string name="toggle_theme">Toggle theme</string>
+    <string name="add_photos">Add photos</string>
+    <string name="back">Back</string>
+</resources>
